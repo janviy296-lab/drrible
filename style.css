@@ -1,0 +1,150 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+     overflow: hidden;
+    /* width: 100vw; */
+}
+header{
+    height: 10%;
+    background-color: antiquewhite;
+
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    /* margin-left: 20px; */
+}
+/* .nav button{
+    background-image: white;
+    color: black;
+    border: none; 
+    margin:10px;
+    cursor: pointer;
+} */
+.btn-1 button{
+    border: none;
+    font-size: x-small;
+    background-image: white;
+    color: black;
+    margin-left: 30px;
+    padding: 3px;
+    border-radius: 10px;
+    cursor: pointer;
+    gap: 20px;
+}
+.btn-2 button{
+    background-image: white;
+    cursor: pointer;
+    padding: 3px;
+    gap: 10px;
+    margin-top:5px;
+}
+#log{
+    border: none;
+}
+main{
+height:90%;
+display: grid;
+grid-template-columns:repeat(6,1fr);
+grid-template-rows:repeat(6,1fr);
+gap: 20px;
+}
+ .scale{
+    background-image:url("./assests/bridges.jpg") ;
+     background-size: cover;
+     height:200px;
+     transition:all 7s ease-in;
+}
+
+
+.scale:hover{
+    cursor: pointer;
+    transform: scale(1.2);
+}
+
+.rotate{
+    grid-row:2 span;
+    grid-column:3 span;
+    background-image:url("./assests/island.jpg") ;
+    background-size: cover;
+    transition: all,5s,ease-in;
+}
+.rotate:hover{
+    cursor: pointer;
+    transform: rotate(50deg);
+    opacity: 0.2;
+}
+
+.content3{
+    background-image:url("./assests/grass.jpg") ;
+    background-size: cover;
+    
+}
+.translatex{
+    background-image: url("./assests/butterfly.jpg");
+    background-size: cover;
+    transition:all,5s,ease ; 
+}
+.translatex:hover{
+    background-color: cadetblue;
+    transform: translateX(50px);
+
+}
+
+.content5{
+    background-image: url("./assests/magic.jpg");
+    background-size: cover;
+    height: 200px;
+}
+.content6{
+    background-image:url("./assests/peacock.jpg");
+    background-size: cover;
+    
+}
+.content7{
+    background-image:url("./assests/sun.jpg") ;
+    background-size: cover;
+    
+}
+.skew{
+    background-image: url("./assests/village.jpg");
+    background-size: cover;
+    height: 250px;
+    transition: all, 5s,ease;
+}
+.skew:hover{
+    background-color: aqua;
+    transform: skew(-180deg);
+    cursor: pointer;
+}
+.content9{
+    background-image: url("./assests/waterfall.jpg");
+    background-size: cover;
+}
+.content10{
+        background-image: url("./assests/mountain.jpg");
+        background-size: cover;
+}
+.content11{
+    grid-row: 2 span;
+    grid-column: 3 span;
+    background-image: url("./assests/book.jpg");
+    background-size: cover;
+    height: 500px;
+}
+.content12{
+    background-image: url("./assests/baby\ hand.jpg");
+    background-size: cover;
+}
+.content13{
+    background-image: url("./assests/giraffe.jpg");
+    background-size: cover;
+}
+.content14{
+    background-image: url("./assests/cloud.jpg");
+    background-size: cover;
+}
